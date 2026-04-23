@@ -19,7 +19,7 @@
   "license": "MIT",
   "homepage": "https://github.com/tjcorr/gha-unique-name-generator#readme",
   "dependencies": {
-    "@actions/core": "^1.10.0",
+    "@actions/core": "^1.11.1",
     "unique-names-generator": "^4.7.1"
   },
   "devDependencies": {
